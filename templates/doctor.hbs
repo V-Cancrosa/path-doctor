@@ -1,0 +1,70 @@
+<div class="pd-root">
+  <p class="pd-intro">{{localize "PATHDOCTOR.Intro"}}</p>
+  <div class="pd-busy {{#unless busy}}hidden{{/unless}}">{{busy}}</div>
+
+  <section class="pd-step">
+    <h3><span class="pd-num">1</span> {{localize "PATHDOCTOR.Step1"}}</h3>
+    <button type="button" data-action="scan"><i class="fa-solid fa-magnifying-glass"></i> {{localize "PATHDOCTOR.Scan"}}</button>
+    {{#if scanned}}
+    <p class="pd-summary">{{localize "PATHDOCTOR.Summary" refs=total.refs files=total.files ok=total.ok}}
+      <b class="{{#if missingCount}}pd-bad{{else}}pd-good{{/if}}">{{localize "PATHDOCTOR.MissingCount" n=missingCount}}</b>
+      {{#if unknownCount}}· <span title="{{localize "PATHDOCTOR.UnknownHint"}}">{{localize "PATHDOCTOR.UnknownCount" n=unknownCount}}</span>{{/if}}</p>
+    {{/if}}
+  </section>
+
+  {{#if missingCount}}
+  <section class="pd-step">
+    <h3><span class="pd-num">2</span> {{localize "PATHDOCTOR.Step2"}}</h3>
+    <div class="pd-row">
+      <label>{{localize "PATHDOCTOR.Source"}} <select name="source">{{#each sources}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="pd-grow">{{localize "PATHDOCTOR.Root"}} <input type="text" name="root" value="{{library.root}}" placeholder="{{localize "PATHDOCTOR.RootHint"}}"></label>
+      <button type="button" data-action="index"><i class="fa-solid fa-folder-tree"></i> {{localize "PATHDOCTOR.Index"}}</button>
+    </div>
+    {{#if library.indexed}}<p class="pd-hint">{{localize "PATHDOCTOR.Indexed" n=library.count}}</p>{{/if}}
+
+    <h4>{{localize "PATHDOCTOR.Rules"}}</h4>
+    <p class="pd-hint">{{localize "PATHDOCTOR.RulesHint"}}</p>
+    {{#each rules}}<div class="pd-rule"><code>{{from}}</code> → <code>{{to}}</code> <a data-action="removeRule" data-i="{{i}}" title="{{localize "PATHDOCTOR.Remove"}}"><i class="fa-solid fa-xmark"></i></a></div>{{/each}}
+    {{#each suggestions}}<div class="pd-rule pd-sugg"><code>{{from}}</code> → <code>{{to}}</code> <small>({{count}})</small> <a data-action="takeRule" data-i="{{i}}"><i class="fa-solid fa-plus"></i> {{localize "PATHDOCTOR.UseRule"}}</a></div>{{/each}}
+    <div class="pd-row">
+      <input type="text" name="ruleFrom" placeholder="{{localize "PATHDOCTOR.RuleFrom"}}">
+      <span>→</span>
+      <input type="text" name="ruleTo" placeholder="{{localize "PATHDOCTOR.RuleTo"}}">
+      <button type="button" data-action="addRule"><i class="fa-solid fa-plus"></i> {{localize "PATHDOCTOR.AddRule"}}</button>
+    </div>
+  </section>
+
+  <section class="pd-step pd-list">
+    <h3><span class="pd-num">3</span> {{localize "PATHDOCTOR.Step3"}}</h3>
+    {{#each groups}}
+      <details open class="pd-group"><summary><code>{{dir}}</code> <small>({{rows.length}})</small></summary>
+      {{#each rows}}
+        <div class="pd-item {{#if noMatch}}pd-nomatch{{/if}}">
+          <input type="checkbox" data-use="{{i}}" {{#if use}}checked{{/if}} {{#unless fix}}disabled{{/unless}}>
+          <div class="pd-main">
+            <div class="pd-old" title="{{path}}"><b>{{name}}</b> <small>{{usesLabel}}</small></div>
+            <div class="pd-new">
+              {{#if options.length}}<select data-pick="{{i}}"><option value="">{{localize "PATHDOCTOR.PickCandidate"}}</option>{{#each options}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{value}}</option>{{/each}}</select>{{/if}}
+              <input type="text" data-fix="{{i}}" value="{{fix}}" placeholder="{{#if noMatch}}{{localize "PATHDOCTOR.NoMatch"}}{{else}}{{localize "PATHDOCTOR.NewPath"}}{{/if}}">
+            </div>
+          </div>
+          {{#if fix}}<img class="pd-thumb" src="{{fix}}" alt="" loading="lazy">{{/if}}
+        </div>
+      {{/each}}
+      </details>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  {{#if unknownCount}}
+  <details class="pd-step pd-unknown"><summary>{{localize "PATHDOCTOR.UnknownList" n=unknownCount}}</summary>
+    <p class="pd-hint">{{localize "PATHDOCTOR.UnknownHint"}}</p>
+    <ul>{{#each unknown}}<li><code>{{path}}</code> <small>{{uses}}</small></li>{{/each}}</ul>
+  </details>
+  {{/if}}
+
+  <footer class="pd-foot">
+    <button type="button" data-action="undo" {{#unless canUndo}}disabled{{/unless}}><i class="fa-solid fa-rotate-left"></i> {{localize "PATHDOCTOR.Undo"}}</button>
+    <button type="button" data-action="apply" class="pd-primary" {{#unless fixCount}}disabled{{/unless}}><i class="fa-solid fa-wand-magic-sparkles"></i> {{localize "PATHDOCTOR.Apply" n=fixCount}}</button>
+  </footer>
+</div>

@@ -1,0 +1,39 @@
+/* Path Doctor — window styles. Uses Foundry's own theme variables, so it fits light and dark themes and any system. */
+.path-doctor .window-content { padding: 0; }
+.path-doctor .pd-root { display: flex; flex-direction: column; gap: .5rem; padding: .75rem 1rem; min-height: 100%; }
+.path-doctor .pd-intro { margin: 0; opacity: .85; }
+.path-doctor .pd-busy { padding: .35rem .6rem; border-radius: 4px; background: var(--color-warm-2, #c9593f22); font-weight: 600; }
+.path-doctor .pd-busy.hidden { display: none; }
+.path-doctor .pd-step { border: 1px solid var(--color-border, #7a7971); border-radius: 6px; padding: .5rem .75rem; }
+.path-doctor .pd-step h3 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .4rem; border: 0; font-size: 1.05rem; }
+.path-doctor .pd-step h4 { margin: .6rem 0 .2rem; border: 0; }
+.path-doctor .pd-num { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--color-text-hyperlink, #ff6400); color: #fff; font-size: .85rem; }
+.path-doctor .pd-summary { margin: .4rem 0 0; }
+.path-doctor .pd-bad { color: var(--color-level-error, #c0392b); }
+.path-doctor .pd-good { color: var(--color-level-success, #2e8b57); }
+.path-doctor .pd-hint { margin: .2rem 0; font-size: .85em; opacity: .8; }
+.path-doctor .pd-row { display: flex; gap: .5rem; align-items: center; margin: .3rem 0; flex-wrap: wrap; }
+.path-doctor .pd-row label { display: flex; gap: .35rem; align-items: center; white-space: nowrap; }
+.path-doctor .pd-grow { flex: 1; }
+.path-doctor .pd-grow input { flex: 1; }
+.path-doctor .pd-row > input { flex: 1; min-width: 10rem; }
+.path-doctor .pd-row button { flex: none; width: auto; }
+.path-doctor .pd-rule { display: flex; gap: .4rem; align-items: center; margin: .15rem 0; word-break: break-all; }
+.path-doctor .pd-sugg { opacity: .8; }
+.path-doctor .pd-list { flex: 1; overflow-y: auto; min-height: 8rem; }
+.path-doctor .pd-group > summary { cursor: pointer; margin: .3rem 0; word-break: break-all; }
+.path-doctor .pd-item { display: flex; gap: .5rem; align-items: center; padding: .3rem 0; border-bottom: 1px dashed var(--color-border-light-tertiary, #7a797155); }
+.path-doctor .pd-item.pd-nomatch .pd-old b { color: var(--color-level-error, #c0392b); }
+.path-doctor .pd-main { flex: 1; min-width: 0; }
+.path-doctor .pd-old { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.path-doctor .pd-old small { opacity: .7; margin-left: .3rem; }
+.path-doctor .pd-new { display: flex; gap: .35rem; margin-top: .2rem; }
+.path-doctor .pd-new select { flex: 0 1 45%; min-width: 0; }
+.path-doctor .pd-new input { flex: 1; min-width: 0; }
+.path-doctor .pd-thumb { flex: none; width: 48px; height: 48px; object-fit: contain; border: 1px solid var(--color-border, #7a7971); border-radius: 4px; background: #0003; }
+.path-doctor .pd-unknown ul { margin: .3rem 0; padding-left: 1.2rem; max-height: 10rem; overflow-y: auto; word-break: break-all; }
+.path-doctor .pd-foot { display: flex; gap: .5rem; justify-content: flex-end; margin-top: auto; padding-top: .5rem; }
+.path-doctor .pd-foot button { flex: none; width: auto; }
+.path-doctor .pd-primary { font-weight: 700; }
+.pd-warn { color: var(--color-level-error, #c0392b); }
+.pd-skip { max-height: 8rem; overflow-y: auto; word-break: break-all; font-size: .85em; }
