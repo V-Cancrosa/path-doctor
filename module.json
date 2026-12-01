@@ -2,7 +2,7 @@
   "id": "path-doctor",
   "title": "Path Doctor",
   "description": "Finds and fixes broken file paths (portraits, tokens, maps, tiles, sounds, journal images) after you move or rename files in your asset library — The Forge or your own server. Works with any game system. Preview first, undo afterwards.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "authors": [
     {
       "name": "V-Cancrosa"

@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.1.2",
+    "date": "2026-12-01",
+    "pl": {
+      "gm": [
+        "Nowa okładka i ikona we własnym stylu Path Doctora (karta pacjenta, EKG, plaster)."
+      ],
+      "players": []
+    },
+    "en": {
+      "gm": [
+        "New cover and icon in Path Doctor's own style (patient chart, ECG, bandage)."
+      ],
+      "players": []
+    }
+  },
+  {
     "version": "0.1.1",
     "date": "2026-12-01",
     "pl": {
