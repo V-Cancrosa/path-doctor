@@ -1,0 +1,28 @@
+name: First interaction
+
+# Greets people opening their first issue or pull request in this repository.
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/first-interaction@v1.3.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-message: |
+            Thanks for reporting this! To help track it down, please include your Foundry VTT version and build, your game system, whether you play on The Forge, and any console messages starting with `path-doctor |` (press F12 to open the console).
+
+            Dzięki za zgłoszenie! Podaj proszę wersję i build Foundry VTT, system gry, czy grasz na The Forge, oraz komunikaty z konsoli zaczynające się od `path-doctor |` (konsola: F12).
+          pr-message: |
+            Thanks for your first pull request to Path Doctor! Please run `npm test` and describe what you changed and how you tested it in Foundry.
+
+            Dzięki za pierwszy pull request do Path Doctor! Uruchom proszę `npm test` i opisz, co zmieniłeś i jak sprawdziłeś to w Foundry.

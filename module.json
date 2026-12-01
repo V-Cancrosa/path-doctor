@@ -2,16 +2,17 @@
   "id": "path-doctor",
   "title": "Path Doctor",
   "description": "Finds and fixes broken file paths (portraits, tokens, maps, tiles, sounds, journal images) after you move or rename files in your asset library — The Forge or your own server. Works with any game system. Preview first, undo afterwards.",
-  "version": "0.1.0",
-  "compatibility": {
-    "minimum": "13",
-    "verified": "14"
-  },
+  "version": "0.1.1",
   "authors": [
     {
       "name": "V-Cancrosa"
     }
   ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
   "esmodules": [
     "scripts/module.mjs"
   ],
@@ -31,8 +32,21 @@
     }
   ],
   "url": "https://github.com/V-Cancrosa/path-doctor",
-  "bugs": "https://github.com/V-Cancrosa/path-doctor/issues",
   "manifest": "https://github.com/V-Cancrosa/path-doctor/releases/latest/download/module.json",
   "download": "https://github.com/V-Cancrosa/path-doctor/releases/latest/download/module.zip",
-  "license": "LICENSE"
+  "readme": "https://github.com/V-Cancrosa/path-doctor#readme",
+  "bugs": "https://github.com/V-Cancrosa/path-doctor/issues",
+  "changelog": "https://github.com/V-Cancrosa/path-doctor/blob/main/docs/changelog.json",
+  "license": "LICENSE",
+  "media": [
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/V-Cancrosa/path-doctor/main/assets/media/cover.png",
+      "caption": "Path Doctor — broken file path repair"
+    },
+    {
+      "type": "icon",
+      "url": "https://raw.githubusercontent.com/V-Cancrosa/path-doctor/main/assets/media/icon.png"
+    }
+  ]
 }

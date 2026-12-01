@@ -1,0 +1,38 @@
+[
+  {
+    "version": "0.1.1",
+    "date": "2026-12-01",
+    "pl": {
+      "gm": [
+        "Okładka i ikona modułu, pełny opis, linki do instrukcji, zgłaszania błędów i listy zmian (widoczne w Foundry i na The Forge).",
+        "Deklarowana zgodność: Foundry V13–V14.",
+        "Przy pierwszym zgłoszeniu błędu GitHub prosi o wersję Foundry i komunikaty „path-doctor |” z konsoli."
+      ],
+      "players": []
+    },
+    "en": {
+      "gm": [
+        "Module cover and icon, a full description, and links to the guide, bug reports and changelog (shown in Foundry and on The Forge).",
+        "Declared compatibility: Foundry V13–V14.",
+        "On a first bug report, GitHub asks for the Foundry version and the “path-doctor |” console messages."
+      ],
+      "players": []
+    }
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-01",
+    "pl": {
+      "gm": [
+        "Pierwsze wydanie: skan świata, szukanie plików w bibliotece, reguły folderów, podgląd z miniaturami, naprawa i cofanie."
+      ],
+      "players": []
+    },
+    "en": {
+      "gm": [
+        "First release: world scan, library search, folder rules, preview with thumbnails, fix and undo."
+      ],
+      "players": []
+    }
+  }
+]

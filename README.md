@@ -1,5 +1,7 @@
 # Path Doctor
 
+![Path Doctor — broken file path repair](assets/media/cover.png)
+
 A Foundry VTT module (v13–v14, any game system) that **finds and fixes broken file paths** after you move or
 rename files in your asset library — The Forge Asset Library or your own server's user data.
 
