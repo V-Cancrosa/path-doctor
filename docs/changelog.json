@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.1.3",
+    "date": "2026-12-22",
+    "pl": {
+      "gm": [
+        "Nowy baner, ikona i diegetyczny opis modułu. Bez zmian mechaniki."
+      ],
+      "players": []
+    },
+    "en": {
+      "gm": [
+        "New cover, icon and in-world description. No changes to game mechanics."
+      ],
+      "players": []
+    }
+  },
+  {
     "version": "0.1.2",
     "date": "2026-12-01",
     "pl": {

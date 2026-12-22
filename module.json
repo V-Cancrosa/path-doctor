@@ -1,8 +1,8 @@
 {
   "id": "path-doctor",
   "title": "Path Doctor",
-  "description": "Finds and fixes broken file paths (portraits, tokens, maps, tiles, sounds, journal images) after you move or rename files in your asset library — The Forge or your own server. Works with any game system. Preview first, undo afterwards.",
-  "version": "0.1.2",
+  "description": "<p><em>Some trails vanish, but what lies at their end is not always lost. A portrait without a home, a map without a road, a song stranded in silence: follow the broken threads, find where they lead, and mend the paths before the world forgets them.</em></p><p>Finds and fixes broken file paths (portraits, tokens, maps, tiles, sounds, journal images) after you move or rename files in your asset library — The Forge or your own server. Works with any game system. Preview first, undo afterwards.</p>",
+  "version": "0.1.3",
   "authors": [
     {
       "name": "V-Cancrosa"
@@ -42,7 +42,7 @@
     {
       "type": "cover",
       "url": "https://raw.githubusercontent.com/V-Cancrosa/path-doctor/main/assets/media/cover.png",
-      "caption": "Path Doctor — broken file path repair"
+      "caption": "Path Doctor"
     },
     {
       "type": "icon",

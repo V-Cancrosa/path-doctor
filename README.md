@@ -2,6 +2,10 @@
 
 ![Path Doctor — broken file path repair](assets/media/cover.png)
 
+> **EN:** Some trails vanish, but what lies at their end is not always lost. A portrait without a home, a map without a road, a song stranded in silence: follow the broken threads, find where they lead, and mend the paths before the world forgets them.
+>
+> **PL:** Niektóre szlaki znikają, lecz nie zawsze ginie to, co czekało u ich kresu. Portret bez domu, mapa bez drogi, pieśń uwięziona w ciszy — podążaj za zerwanymi nićmi, odszukaj ich końce i napraw ścieżki, nim świat o nich zapomni.
+
 A Foundry VTT module (v13–v14, any game system) that **finds and fixes broken file paths** after you move or
 rename files in your asset library — The Forge Asset Library or your own server's user data.
 
